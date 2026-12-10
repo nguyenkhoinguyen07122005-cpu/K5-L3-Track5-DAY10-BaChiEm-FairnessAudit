@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 10
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** BaChiEm
+- **Lớp** L3
 - **Nhóm đọc chéo Checkpoint 2 của chúng tôi**
 
 ## Thành viên
@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | @nguyenkhoinguyen07122005-cpu | Nguyễn Khôi Nguyên | 2A202603453 | Mạch 1: ba chu trình (`bien-dai-dien.csv`, `tinh-tay.md`, `thu-tu-choi.md`) và thẻ vai Phần B; mạch 4: Lab 10 Phần B (`lab-10-phan-b/tra-loi.md`, `ket-qua/` của Phần B); chép capstone Ngày 9 sang |
+| 2 | @ngocsangnguyen | Nguyễn Ngọc Sang | 2A202603444 | Mạch 2: Lab 10 Phần A (`kiem-dinh.md`, `dac-trung-v2.txt`, `ket-qua/v1-*`, `v2-*`, model card mục 1–7, `lab-10.md`) |
+| 3 | @daothithuphuong-1801 | Đào Thị Thu Phương | 2A202603457 | Mạch 3: Checkpoint 2 (model card mục 8–10, `capstone/checkpoint-2.md`, mục "Công bằng và minh bạch của mô hình" trong Charter) |
 
 ## Vai trong ba chu trình và Lab 10
 
@@ -19,17 +20,27 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Biến đại diện | | | |
-| Chu trình 2 · Đo công bằng | | | |
-| Chu trình 3 · Thư từ chối | | | |
-| Lab 10 | | | |
-| Checkpoint 2 · người trình bày nếu được gọi | | | |
+| Chu trình 1 · Biến đại diện | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen | @daothithuphuong-1801 |
+| Chu trình 2 · Đo công bằng | @nguyenkhoinguyen07122005-cpu | @daothithuphuong-1801 | @ngocsangnguyen |
+| Chu trình 3 · Thư từ chối | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen | @daothithuphuong-1801 |
+| Lab 10 | @ngocsangnguyen | @daothithuphuong-1801 | @ngocsangnguyen |
+| Checkpoint 2 · người trình bày nếu được gọi | @daothithuphuong-1801 | @ngocsangnguyen | @nguyenkhoinguyen07122005-cpu |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @nguyenkhoinguyen07122005-cpu
+
+- Việc đã làm:
+- Điều học được:
+
+### @ngocsangnguyen
+
+- Việc đã làm:
+- Điều học được:
+
+### @daothithuphuong-1801
 
 - Việc đã làm:
 - Điều học được:
