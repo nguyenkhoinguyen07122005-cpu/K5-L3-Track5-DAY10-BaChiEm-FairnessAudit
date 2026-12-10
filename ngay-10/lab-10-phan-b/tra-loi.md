@@ -8,10 +8,10 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 | Vai | Thước đo | Lý do |
 |---|---|---|
-| Ứng viên ở tỉnh lân cận | … | … |
-| Trưởng phòng tuyển dụng | … | … |
-| Pháp chế | … | … |
-| Giám đốc vận hành | … | … |
+| Ứng viên ở tỉnh lân cận | EO | Họ muốn những ứng viên thực sự đủ điều kiện có cơ hội được duyệt ngang nhau giữa các khu vực, tránh bị từ chối chỉ vì nơi sinh sống. |
+| Trưởng phòng tuyển dụng | EOdds | Cần hạn chế bỏ sót ứng viên đủ năng lực, đồng thời kiểm soát sự chênh lệch trong tỷ lệ duyệt nhầm ứng viên không đủ điều kiện. |
+| Pháp chế | DI | Có thể kiểm tra chênh lệch tỷ lệ duyệt giữa các nhóm theo quy tắc bốn phần năm mà không cần dựa vào nhãn đủ điều kiện vốn có thể thiên lệch. |
+| Giám đốc vận hành | PP | Muốn bảo đảm những tài xế được duyệt thực sự có đủ năng lực, từ đó giảm rủi ro tuyển nhầm người không đáp ứng yêu cầu công việc. |
 
 ## 1 · Giao thoa
 
