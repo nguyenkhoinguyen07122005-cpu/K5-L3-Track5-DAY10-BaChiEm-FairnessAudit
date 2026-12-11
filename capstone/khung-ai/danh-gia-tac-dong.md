@@ -6,7 +6,7 @@
 
 ## 1. Hệ thống và bối cảnh
 
-- Mục đích và quyết định hệ thống đưa ra: Đánh giá DriverFast v2 đang được đề xuất triển khai, có đối chiếu với v1 hiện đang chạy tại Việt Nam. Mô hình chấm điểm hồ sơ ứng tuyển tài xế để đề xuất duyệt hoặc từ chối trước khi gọi phỏng vấn; v2 thêm tự động từ chối khoảng 18% hồ sơ có điểm dưới 0,2 và mở rộng sang ứng viên Ba Lan từ tháng 3/2027.
+- Mục đích và quyết định hệ thống đưa ra: Đánh giá DriverFast v2 đang được đề xuất triển khai, có đối chiếu với v1 hiện đang chạy tại Việt Nam. Mô hình chấm điểm hồ sơ ứng tuyển tài xế để đề xuất duyệt hoặc từ chối trước khi gọi phỏng vấn; v2 thêm tự động từ chối khoảng 18% hồ sơ có điểm dưới 0,2 và mở rộng sang ứng viên Ba Lan từ tháng 3/2027. Mức rủi ro theo sổ đăng ký: EU AI Act CAO (Phụ lục III điểm 4(a)), Việt Nam THAP, cấp nội bộ CAP_3; chủ hệ thống là Trưởng phòng Tuyển dụng tài xế.
 - Ai dùng kết quả, có người duyệt trước không: Bộ phận Tuyển dụng tài xế dùng kết quả để hỗ trợ xếp hạng và lựa chọn ứng viên. Với v1, nhân viên tuyển dụng vẫn quyết định cuối cùng nhưng chỉ đảo đề xuất của mô hình ở 2% hồ sơ. Với v2, hồ sơ dưới 0,2 bị từ chối tự động, không qua nhân viên xem xét trước.
 - Ai bị ảnh hưởng, bao nhiêu người, ở đâu: Ứng viên tài xế ở Việt Nam (dữ liệu huấn luyện hiện có 977 hồ sơ từ nguồn S1B_APP) và ứng viên ở Ba Lan khi mở rộng; chưa có số lượng ứng viên Ba Lan dự kiến bị ảnh hưởng.
 

@@ -42,5 +42,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @daothithuphuong-1801
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách mạch 3 (Checkpoint 2). Hoàn thiện model card DriverFast v2 với mục 8 (cân nhắc đạo đức), mục 9 (khuyến cáo và giới hạn) và mục 10 (tóm tắt cho ứng viên bằng lời thường). Điền mục "Công bằng và minh bạch của mô hình" trong Charter: chỉ số chính và ngưỡng, nơi giữ dữ liệu nhạy cảm, người chạy kiểm định, thư từ chối và kênh khiếu nại, chủ sở hữu model card. Lập phiếu `checkpoint-2.md`, tự đánh giá bảy phần, soát chéo A10 qua năm file và bổ sung mức rủi ro còn thiếu ở model card và đánh giá tác động. Chạy `python -m labkit --checkpoint-2` tới khi đạt "Sẵn sàng nộp Checkpoint 2".
+- Điều học được: Một mô hình "đạt chuẩn công bằng" chưa chắc đã công bằng. DriverFast v2 đạt DI ở cả giới tính, tuổi và khu vực, nhưng nhãn huấn luyện vẫn là quyết định tuyển dụng cũ, nhóm từ 50 tuổi chỉ có 40 người, và EO theo tuổi, PP theo khu vực lại xấu đi. Vì vậy con số kiểm định phải đi kèm các cam kết vận hành ghi rõ trong Charter và model card: có người xem xét mọi đề xuất từ chối, ứng viên được biết lý do và được khiếu nại, và mô hình phải được kiểm định lại định kỳ. Thiếu những cam kết đó thì đạt ngưỡng chỉ là đạt trên giấy.
