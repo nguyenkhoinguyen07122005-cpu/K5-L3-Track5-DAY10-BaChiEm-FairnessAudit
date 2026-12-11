@@ -32,8 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenkhoinguyen07122005-cpu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Làm ba chu trình: soát mười đặc trưng đề xuất tìm biến đại diện cho giới tính, tuổi (`bien-dai-dien.csv`), tính tay tỷ lệ duyệt và TPR trên 20 ứng viên (`tinh-tay.md`), viết thư từ chối bằng lời thường cho hồ sơ H01232 và báo Ủy ban lý do thật là khu vực sống (`thu-tu-choi.md`); điền thẻ vai Phần B trước khi chạy script; chép bản capstone Ngày 9 sang fork Ngày 10.
+- Điều học được: Mình nhận ra rằng một mô hình có tỷ lệ duyệt bằng nhau giữa nam và nữ chưa chắc đã công bằng, vì tỷ lệ phát hiện đúng người đủ điều kiện vẫn có thể chênh lệch đáng kể. Ngoài ra, bỏ một thuộc tính nhạy cảm không có nghĩa là loại bỏ được ảnh hưởng của nó nếu vẫn còn các biến đại diện như tên đệm.
 
 ### @ngocsangnguyen
 
