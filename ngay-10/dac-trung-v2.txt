@@ -1,11 +1,8 @@
-# DriverFast v2: danh sách cột làm đặc trưng, mỗi dòng một cột. Bắt đầu từ v1 rồi xóa, thêm theo quyết định của nhóm.
+# DriverFast v2: giữ ba cột đã xác định trong Charter, mục Quản trị AI.
 # Cột dùng được: diem_bai_test, so_vi_pham, nam_kinh_nghiem, loai_xe, gioi_tinh, tuoi, hon_nhan, khu_vuc, thiet_bi
+# Bỏ nam_kinh_nghiem vì thiếu dữ liệu và có tín hiệu giới tính; cần chuẩn hóa cách khai trước khi xét dùng lại.
+# Bỏ khu_vuc và thiet_bi theo chính sách AI; bỏ gioi_tinh, tuoi, hon_nhan khỏi đầu vào quyết định.
+# Các thuộc tính nhóm trong dữ liệu gốc vẫn được giữ nguyên để kiểm định công bằng.
 diem_bai_test
 so_vi_pham
-nam_kinh_nghiem
 loai_xe
-gioi_tinh
-tuoi
-hon_nhan
-khu_vuc
-thiet_bi

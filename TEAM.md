@@ -2,7 +2,7 @@
 
 - **Tên nhóm** BaChiEm
 - **Lớp** L3
-- **Nhóm đọc chéo Checkpoint 2 của chúng tôi**
+- **Nhóm đọc chéo Checkpoint 2 của chúng tôi**: Nhóm onlyVSF
 
 ## Thành viên
 
@@ -37,8 +37,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @ngocsangnguyen
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành mạch 2: huấn luyện và đo công bằng v1/v2, ghi DI và ngưỡng trước khi giảm thiểu, sửa cấu hình v2 theo Charter, hoàn thiện báo cáo kiểm định, giải thích H00902, model card mục 1–7 và ghi chép Lab 10; đối chiếu số với các file ket-qua/ và chạy các lệnh tự kiểm.
+- Điều học được: Đạt DI ở cả giới tính, tuổi và khu vực chưa có nghĩa mọi thước đo đều tốt lên: v2 cải thiện tỷ lệ duyệt nhưng chênh TPR theo tuổi và PP theo khu vực tăng. Độ chính xác so với quyết định tuyển dụng cũ không thay thế kiểm tra năng lực thực tế; cần chấm lại nhãn, báo cỡ nhóm và để con người xem xét quyết định.
 
 ### @daothithuphuong-1801
 
